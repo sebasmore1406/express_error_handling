@@ -1,0 +1,26 @@
+{
+  "name": "express_error_handling",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sebasmore1406/express_error_handling.git"
+  },
+  "keywords": [
+    "Express",
+    "Error handling"
+  ],
+  "author": "sebasmore1406",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sebasmore1406/express_error_handling/issues"
+  },
+  "homepage": "https://github.com/sebasmore1406/express_error_handling#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
